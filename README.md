@@ -1,87 +1,120 @@
-# Sheikh MD Saif
-### Full Stack Developer
+# Sheikh Mohammad Saif
+### Full Stack Developer | Backend Engineering | Database Systems
 
-Backend-focused engineer building data-driven web applications, analytics dashboards, AI-assisted query systems, and cloud-integrated services — across both Python and Java ecosystems.
+IT professional with hands-on experience in software development, backend engineering, database management, and enterprise technology systems. Experienced in building data-driven web applications, REST APIs, analytics dashboards, and AI-assisted applications using Python, Java, JavaScript, and SQL.
+
+Interested in developing reliable, scalable software solutions and continuously expanding my knowledge of modern full-stack technologies.
 
 ---
 
-## Tech Stack
+## Technical Skills
 
-**Languages**
+**Programming Languages**
+
 `Python` `Java` `JavaScript` `SQL` `C/C++`
 
-**Frameworks & Libraries**
-`Django` `FastAPI` `Spring Boot` `React.js` `Pandas` `NumPy`
+**Backend Development**
 
-**Cloud & Infrastructure**
-`AWS S3` `PostgreSQL` `MS SQL Server` `REST APIs` `Git`
+`Django` `FastAPI` `Spring Boot` `REST APIs`
 
----
+**Frontend Development**
 
-## Focus Areas
+`React.js` `HTML` `CSS` `JavaScript`
 
-- Backend Development (Python & Java)
-- Cloud-Integrated Application Architecture
-- Dashboard & Reporting Systems
-- Database Optimization & Advanced SQL
-- AI-Assisted Query Generation
-- Banking & Financial Systems
+**Databases**
+
+`PostgreSQL` `Oracle` `Microsoft SQL Server` `MySQL`
+
+**Cloud & Development Tools**
+
+`AWS S3` `Git` `GitHub`
+
+**Data & AI**
+
+`Pandas` `NumPy` `Ollama` `RAG`
 
 ---
 
 ## Featured Projects
 
-### SQL Data Analytics Project — T-SQL / SQL Server &nbsp;`SQL`
-End-to-end analytics on a sales data warehouse (60K+ records, 18K+ customers), from exploration to BI-ready reporting views.
-- Ran exploratory analysis and advanced analytics: YoY trends, running totals, ranking, customer segmentation and part-to-whole breakdowns
-- Built reusable customer and product report views with KPIs such as recency, average order value and monthly spend
-- Used CTEs, window functions (`LAG`, `RANK`, `SUM() OVER`) and star-schema joins
-- [View repository](https://github.com/Sheikh-MD-Saif/sql-data-analytics-project)
+### 1. AI-Powered Dynamic Query Generator
+**Python | Django | FastAPI | PostgreSQL | Oracle | RAG**
 
----### File Upload Platform — Spring Boot + React.js + AWS S3 &nbsp;`Java`
-Full-stack web application for scalable file management via cloud storage.
-- Built a React.js frontend connected to a Spring Boot REST API for seamless file upload and management
-- Integrated AWS S3 for secure, scalable cloud-based file storage
-- Implemented end-to-end data flow between client, server, and cloud using Java, REST APIs, and React hooks
+An AI-assisted application developed during my internship at Sonali Intellect to help banking professionals generate and execute SQL queries using natural language.
 
----
+- Worked on frontend development and application integration.
+- Developed dashboard interfaces for business analytics and reporting.
+- Worked with Django and FastAPI backend services.
+- Integrated PostgreSQL and Oracle database operations.
+- Implemented AI-assisted query generation using Retrieval-Augmented Generation (RAG).
 
-### Dynamic Query Generator &nbsp;`Python`
-AI-assisted banking query generation system for structured reporting and analytics.
-- Translates natural language inputs into structured SQL queries for banking operations
-- Designed for reporting accuracy and auditability in financial environments
+*Developed during an internship; source code is not publicly available.*
 
----
+### 2. File Upload Platform
+**Java | Spring Boot | React.js | AWS S3**
 
-### Analytics Dashboard &nbsp;`Python`
-Interactive dashboard for business reporting and transactional insights.
-- Real-time visualization of business metrics and transactional data
-- Built with Django/FastAPI backend and React frontend
+A full-stack application for file management and cloud-based storage.
 
----
+- Developed a React frontend integrated with Spring Boot REST APIs.
+- Integrated AWS S3 for cloud-based file storage.
+- Implemented communication between frontend, backend, and cloud storage services.
 
-### Smart Parking System &nbsp;`C/C++`
-Low-cost intelligent parking and license plate recognition system.
-- Embedded system design with computer vision for plate recognition
-- Optimized for cost-effective deployment in resource-constrained environments
+### 3. SQL Data Analytics Project
+**T-SQL | Microsoft SQL Server | Data Analytics**
 
----
+An end-to-end SQL analytics project involving a sales data warehouse containing more than 60,000 sales records.
 
-## Experience
+- Performed exploratory and advanced data analysis.
+- Applied joins, CTEs, window functions, and aggregate functions.
+- Conducted customer segmentation, ranking, and time-series analysis.
+- Developed reusable customer and product reporting views.
 
-**Full Stack Developer Intern** — *Sonali Intellect*
+[View Project Repository](https://github.com/Sheikh-MD-Saif/sql-data-analytics-project)
 
----
+### 4. Bangladesh Payment QR Generator
+**Python | qrcode | Pillow**
 
-## Currently Learning
+A Python-based application that generates informational QR codes containing recipient details for popular mobile financial services in Bangladesh.
 
-- Machine Learning & AI
-- System Design & Scalable Backend Architecture
-- Advanced SQL Optimization
-- Cloud Services & Distributed Systems
+- Implemented recipient name and mobile number validation.
+- Supported bKash, Nagad, and Rocket as payment methods.
+- Generated and saved QR codes as PNG images.
+
+[View Project Repository](https://github.com/Sheikh-MD-Saif/Payment-QR)
 
 ---
 
-<p align="center">
-  <i>Open to backend, full-stack, and cloud-focused opportunities.</i>
-</p>
+## Professional Experience
+
+**Associate Support Engineer — ARMOR Bangladesh**
+
+Working with enterprise ATM systems, including system integration testing, user acceptance testing, technical troubleshooting, and transaction-related system analysis.
+
+**Full Stack Developer Intern — Sonali Intellect**
+
+Worked on web application development, database integration, analytics dashboards, and AI-assisted query generation systems.
+
+**Previous Experience — Mercantile Bank PLC**
+
+Professional experience in banking operations, customer relationship management, and business processes.
+
+---
+
+## Currently Learning & Exploring
+
+- PHP and Laravel
+- Advanced React.js and Next.js
+- Full-stack application architecture
+- Software engineering and system design
+- AI and machine learning
+
+---
+
+## Connect With Me
+
+- **LinkedIn:** [linkedin.com/in/sheikhsaif04](https://www.linkedin.com/in/sheikhsaif04/)
+- **GitHub:** [github.com/Sheikh-MD-Saif](https://github.com/Sheikh-MD-Saif)
+
+---
+
+*Interested in Full Stack Development, Backend Engineering, Database Systems, and building practical technology solutions.*
